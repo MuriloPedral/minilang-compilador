@@ -95,6 +95,9 @@ referência nem o ambiente anterior, instalação por requirements.txt e 207
 testes aprovados, com exemplos e nove diagnósticos conferidos. A publicação
 dessas alterações na main integra o fechamento autorizado do conjunto 4 e
 é comprovada pelo histórico e pela referência remota, não por esta declaração.
-O vídeo e as obrigações individuais continuam a cargo do grupo.
+O vídeo foi adicionado pelo grupo em 29/11/2026. O Codex apoiou sua inclusão
+no Git e a atualização do link e dos registros; não gerou nem auditou o
+conteúdo audiovisual nesta rodada. A variante exata do modelo desta execução
+não foi confirmada. As obrigações individuais continuam a cargo do grupo.
 
-Atualização: 28/11/2026.
+Atualização: 29/11/2026.

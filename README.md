@@ -156,16 +156,17 @@ dos colegas. O grupo responde pelas decisões e pela explicação da entrega.
 
 ## Situação da entrega
 
-Código e documentação técnica validados: **pronto para gravar o vídeo**.
+Código e documentação técnica validados; vídeo de apresentação adicionado ao projeto.
 O relatório tem três páginas e foi conferido visualmente. O diário registra
 o processo real; o histórico Git disponível vai de 26 a 28/11 e não comprova
 as quatro semanas esperadas no enunciado.
 
-A entrega ainda depende do vídeo/link, da postagem individual do repositório
-no Teams, do anexo do PDF e da preparação de todos para a arguição.
+A entrega ainda depende da postagem individual do repositório no Teams,
+do anexo do PDF e da preparação de todos para a arguição.
 O fechamento técnico não substitui essas obrigações.
 
 ## Vídeo de apresentação
 
-**Pendente de gravação e publicação.** Será entregue em `docs/apresentacao.mp4`
-ou por link público nesta seção, até 29/11/2026, conforme o enunciado.
+[Assistir ou baixar o vídeo de apresentação](docs/V%C3%ADdeo%20apresenta%C3%A7%C3%A3o%20final%20Compiladores.mp4).
+Arquivo adicionado pelo grupo e incluído no versionamento em 29/11/2026.
+A inclusão do arquivo não representa auditoria do conteúdo audiovisual.

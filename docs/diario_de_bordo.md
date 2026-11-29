@@ -412,3 +412,25 @@ vídeo/link até 29/11, postagem individual no Teams, anexo do relatório e
 preparação da arguição de 01/12. Não foram feitas postagens ou mensagens no
 Teams. O histórico não distribuído por quatro semanas continua sendo uma
 limitação de conformidade; não foram criadas evidências ou datas artificiais.
+
+### 29/11/2026 — Inclusão do vídeo de apresentação
+
+**Objetivo e pedido:** incluir no Git o vídeo adicionado pelo grupo, conforme
+solicitação de Murilo. **Responsável:** Murilo, com apoio do Codex; variante
+exata do modelo não confirmada nesta execução.
+
+**Alterações:** inclusão de `docs/Vídeo apresentação final Compiladores.mp4`,
+link correspondente e atualização do estado da entrega no README; registro
+na declaração de IA. Nenhuma alteração no código ou no histórico anterior.
+
+**Verificações e comandos:** `git status --short`, `git diff --stat`,
+conferência da existência e tamanho do vídeo (96.223.469 bytes),
+`git diff --check` e revisão dos arquivos preparados para `git commit`.
+Não houve nova execução da suíte: esta rodada altera somente o vídeo e
+registros textuais. O conteúdo audiovisual não foi auditado nesta rodada.
+
+**Decisões e pendências:** manter o nome do arquivo fornecido pelo grupo e
+incluir um link local codificado no README. O pedido desta rodada é o commit
+local; não inclui novo push. Permanecem a postagem individual no Teams,
+o anexo do relatório e a preparação para a arguição. O histórico não
+distribuído por quatro semanas continua sendo uma limitação documentada.
